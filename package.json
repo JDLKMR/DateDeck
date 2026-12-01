@@ -1,6 +1,10 @@
 {
   "name": "datedeck",
   "version": "1.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JDLKMR/DateDeck.git"
+  },
   "description": "Shows the date next to the clock in the Steam Deck header.",
   "type": "module",
   "scripts": {
